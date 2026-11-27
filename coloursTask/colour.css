@@ -1,0 +1,11 @@
+/* .h1 is called Class Selector. */
+.h1 {
+  color: green;
+}
+
+/* #display is called ID Selector */
+#display {
+  width:100px;
+  height:100px;
+  border:solid
+}
